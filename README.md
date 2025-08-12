@@ -11,7 +11,7 @@ We tested our approach using the below environment. We recommend using docker to
 - pytorch==1.3.0
 - [PWCNet](https://github.com/NVlabs/PWC-Net) (included). The PWCNet with GPU computation is based on  [Choi et al's work](https://github.com/POSTECH-CVLab/HighQualityFrameInterpolation/tree/master/models/PWCNet). We thank the authors for open-sourcing their code.
 - [PWCNet for CPU](https://github.com/NVlabs/PWC-Net) (added recently for compatibiltiy). The correlation layer in PWCNet with CPU computation is based on  [Chen et al's work](https://github.com/NYCU-MAPL/MaskCRT/blob/main/util/correlation.py). We thank the authors for open-sourcing their code.
-- For more information, please check environment.yml file.
+- ...
 
 Note: This project was originally developed on NVIDIA 2080Ti GPU with CUDA 10.1. Due to incompatibility with the compute capability of newer GPUs (e.g., 3090), a mechanism has been implemented to automatically switch to CPU computation when advanced GPUs are detected. You can conduct ``` python test_device.py``` to check the GPU compatibility.
 
@@ -50,3 +50,6 @@ Please cite our work if you use CCS for low light color imaging.
   publisher={IEEE}
 }
 ```
+## Contact
+Please contact me if there is any question (peiyao@smail.nju.edu.cn)
+
